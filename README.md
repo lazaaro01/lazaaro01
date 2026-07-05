@@ -1,26 +1,17 @@
-# 👋 Desenvolvedor Full Stack
+# 👋 Olá, eu sou Lázaro Vasconcelos
 
-Focado em backend, arquitetura escalável e boas práticas de engenharia de software  
-Com experiência Full Stack, atuando em projetos end-to-end
+Software Engineer com atuação em desenvolvimento de software, arquitetura e infraestrutura cloud.
 
-Sempre fui movido pela curiosidade de entender como os sistemas funcionam. Hoje transformo isso em código, APIs bem estruturadas e aplicações organizadas que resolvem problemas reais.
-
-Tenho experiência no desenvolvimento de aplicações web end-to-end, atuando desde a modelagem de bancos de dados e design de arquitetura, até a construção de interfaces modernas e performáticas. Meu foco está em criar sistemas escaláveis, sustentáveis e de fácil manutenção a longo prazo.
+Minha atuação abrange todas as etapas do desenvolvimento de software, desde a definição da arquitetura até a implementação e entrega de aplicações em ambientes cloud, sempre com foco em escalabilidade, qualidade e manutenibilidade.
 
 ---
 
 ## 🧠 Sobre mim
 
-- Desenvolvimento de **APIs REST** e microsserviços
-- Arquitetura orientada a boas práticas (Clean Code, SOLID)
-- Modelagem e otimização de bancos de dados relacionais
-- Containerização com Docker
-- Deploy e infraestrutura em AWS
-- Integração entre sistemas e pipelines CI/CD  
-
-🎓 Graduando em Análise e Desenvolvimento de Sistemas    
-📈 Evolução contínua em arquitetura de software, observabilidade e sistemas distribuídos  
-
+- 🎓 Graduado em Análise e Desenvolvimento de Sistemas
+- 💼 Desenvolvimento de software com foco em arquitetura, qualidade e escalabilidade
+- ☁️ Experiência com cloud, containers, microsserviços e CI/CD
+- 📚 Compartilho estudos e projetos sobre engenharia de software
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
@@ -28,13 +19,6 @@ Tenho experiência no desenvolvimento de aplicações web end-to-end, atuando de
 [![My Skills](https://skillicons.dev/icons?i=ts,nodejs,nest,go,react,next,postgresql,redis,docker,kubernetes,aws,terraform,grafana)](https://skillicons.dev)
 
 ---
-
-## 📌 O que você vai encontrar aqui
-
-- Projetos focados em backend escalável  
-- Integrações entre sistemas e APIs bem estruturadas  
-- Aplicações fullstack organizadas e sustentáveis  
-- Estudos sobre arquitetura, boas práticas e engenharia de software
   
 ## 📝 Artigos & Conteúdo
 
