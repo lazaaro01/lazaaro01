@@ -8,7 +8,7 @@ I build scalable, maintainable and reliable systems, working across the software
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=ts,nodejs,nest,go,react,next,postgresql,redis,docker,kubernetes,aws,terraform,grafana)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,nodejs,nest,go,next,postgresql,redis,docker,kubernetes,aws,terraform,grafana)](https://skillicons.dev)
 
 ---
 
